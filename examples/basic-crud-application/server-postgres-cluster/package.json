@@ -5,7 +5,7 @@
   "main": "lib/cluster.js",
   "type": "module",
   "scripts": {
-    "start": "node lib/cluster.js"
+    "start": "node init && node lib/cluster.js"
   },
   "repository": {
     "type": "git",

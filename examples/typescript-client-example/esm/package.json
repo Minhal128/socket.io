@@ -5,8 +5,8 @@
   "type": "module",
   "private": true,
   "scripts": {
-    "build": "tsc",
-    "start": "node --no-warnings=ExperimentalWarning --loader ts-node/esm client.ts"
+    "build": "node init && tsc",
+    "start": "node init && node --no-warnings=ExperimentalWarning --loader ts-node/esm client.ts"
   },
   "license": "MIT",
   "dependencies": {
