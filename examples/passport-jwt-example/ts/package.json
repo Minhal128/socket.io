@@ -5,7 +5,7 @@
   "type": "module",
   "description": "Example with passport and JWT (https://www.passportjs.org/packages/passport-jwt/)",
   "scripts": {
-    "start": "node index.js"
+    "start": "node init && node index.js"
   },
   "dependencies": {
     "@types/express": "^4.17.21",
