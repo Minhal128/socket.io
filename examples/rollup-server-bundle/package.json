@@ -7,7 +7,7 @@
   "author": "Damien Arrachequesne <damien.arrachequesne@gmail.com>",
   "license": "ISC",
   "scripts": {
-    "build": "rollup --config rollup.config.js"
+    "build": "node init && rollup --config rollup.config.js"
   },
   "devDependencies": {
     "@rollup/plugin-commonjs": "^21.0.3",

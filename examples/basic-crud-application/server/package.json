@@ -4,8 +4,8 @@
   "description": "Server for the Basic CRUD Socket.IO example",
   "main": "dist/lib/index.js",
   "scripts": {
-    "start": "ts-node lib/index.ts",
-    "build": "tsc",
+    "start": "node init && ts-node lib/index.ts",
+    "build": "node init && tsc",
     "test": "nyc mocha --require ts-node/register test/**/*.ts"
   },
   "repository": {

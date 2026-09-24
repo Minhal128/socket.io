@@ -11,7 +11,7 @@
     "socket.io": "^4.8.3"
   },
   "scripts": {
-    "start": "npx @socket.io/pm2 startOrReload ecosystem.config.js",
+    "start": "node init && npx @socket.io/pm2 startOrReload ecosystem.config.js",
     "stop": "npx @socket.io/pm2 stop pm2-example",
     "ps": "npx @socket.io/pm2 ps",
     "cleanup": "npx @socket.io/pm2 delete pm2-example"

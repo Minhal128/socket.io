@@ -3,8 +3,8 @@
   "version": "1.0.0",
   "description": "A sample Webpack build (for the server)",
   "scripts": {
-    "start": "node dist/server.js",
-    "build": "webpack"
+    "start": "node init && node dist/server.js",
+    "build": "node init && webpack"
   },
   "author": "Damien Arrachequesne",
   "license": "MIT",

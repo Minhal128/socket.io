@@ -12,7 +12,7 @@
     "socket.io": "^4.0.0"
   },
   "scripts": {
-    "start": "node index"
+    "start": "node init && node index"
   },
   "author": "Damien Arrachequesne",
   "license": "MIT"
