@@ -3,12 +3,12 @@
   "version": "0.0.0",
   "scripts": {
     "ng": "ng",
-    "start": "ng serve",
-    "build": "ng build",
+    "start": "node init && ng serve",
+    "build": "node init && ng build",
     "test": "ng test",
     "lint": "ng lint",
     "e2e": "ng e2e",
-    "start:server": "ts-node -O '{\"module\":\"commonjs\"}' server.ts"
+    "start:server": "node init && ts-node -O '{\"module\":\"commonjs\"}' server.ts"
   },
   "private": true,
   "dependencies": {
