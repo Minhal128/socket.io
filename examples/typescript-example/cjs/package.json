@@ -5,9 +5,9 @@
   "type": "commonjs",
   "private": true,
   "scripts": {
-    "build": "tsc",
-    "start:server": "ts-node server.ts",
-    "start:client": "ts-node client.ts"
+    "build": "node init && tsc",
+    "start:server": "node init && ts-node server.ts",
+    "start:client": "node init && ts-node client.ts"
   },
   "author": "Damien Arrachequesne",
   "license": "MIT",

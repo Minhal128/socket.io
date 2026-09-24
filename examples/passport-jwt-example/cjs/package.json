@@ -5,7 +5,7 @@
   "type": "commonjs",
   "description": "Example with passport and JWT (https://www.passportjs.org/packages/passport-jwt/)",
   "scripts": {
-    "start": "node index.js"
+    "start": "node init && node index.js"
   },
   "dependencies": {
     "body-parser": "^1.20.2",

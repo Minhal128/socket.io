@@ -5,8 +5,8 @@
   "type": "commonjs",
   "private": true,
   "scripts": {
-    "build": "tsc",
-    "start": "ts-node client.ts"
+    "build": "node init && tsc",
+    "start": "node init && ts-node client.ts"
   },
   "license": "MIT",
   "dependencies": {

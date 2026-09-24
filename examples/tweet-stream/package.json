@@ -4,7 +4,7 @@
   "description": "tweets about socket.io and javascript",
   "main": "index.js",
   "scripts": {
-    "start": "node index.js"
+    "start": "node init && node index.js"
   },
   "keywords": [
     "socket.io",

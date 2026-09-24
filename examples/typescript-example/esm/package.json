@@ -5,9 +5,9 @@
   "type": "module",
   "private": true,
   "scripts": {
-    "build": "tsc",
-    "start:server": "node --no-warnings=ExperimentalWarning --loader ts-node/esm server.ts",
-    "start:client": "node --no-warnings=ExperimentalWarning --loader ts-node/esm client.ts"
+    "build": "node init && tsc",
+    "start:server": "node init && node --no-warnings=ExperimentalWarning --loader ts-node/esm server.ts",
+    "start:client": "node init && node --no-warnings=ExperimentalWarning --loader ts-node/esm client.ts"
   },
   "author": "Damien Arrachequesne",
   "license": "MIT",

@@ -7,6 +7,6 @@
     "socket.io-client": "^4.8.3"
   },
   "scripts": {
-    "build": "tsc"
+    "build": "node init && tsc"
   }
 }
